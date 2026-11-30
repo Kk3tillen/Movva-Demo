@@ -1,0 +1,16 @@
+.dieta-hero { gap: 16px; }
+.kcal-col { display: flex; flex-direction: column; gap: 16px; }
+.kcal-row { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.macros { display: flex; gap: 12px; width: 147px; }
+.macro { flex: 1 0 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; white-space: nowrap; }
+
+.meals { display: flex; flex-direction: column; gap: 10px; padding: 24px 20px; }
+.meal { display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; cursor: pointer; }
+.meal-ico { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.meal-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px; white-space: nowrap; }
+.meal-body .texts { display: flex; flex-direction: column; gap: 2px; }
+.meal-check { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; margin-right: 18px; }
+
+.dieta-actions { display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 28px; }
+.kcal-col > .kcal-left { margin-top: -10px; }
+.meal-body .texts p { overflow: hidden; text-overflow: ellipsis; }

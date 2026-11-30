@@ -1,0 +1,46 @@
+.home-hero { gap: 16px; padding-bottom: 28px; }
+.greeting { display: flex; flex-direction: column; gap: 4px; }
+.streak {
+  align-self: flex-start;
+  background: #fff;
+  border-radius: 100px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.streak .flame { animation: flicker 1.6s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  30% { transform: scale(1.12, 1.05) rotate(-4deg); }
+  60% { transform: scale(0.96, 1.08) rotate(3deg); }
+}
+
+.summary { display: flex; align-items: center; gap: 12px; padding: 16px; }
+.summary .ico, .ico-box {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.summary .texts { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; white-space: nowrap; }
+
+.title-row { display: flex; align-items: center; justify-content: space-between; }
+
+.challenge { display: flex; flex-direction: column; gap: 10px; padding: 16px; }
+.challenge .head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.challenge .title-group { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.challenge .title-group p { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.challenge .people { font-size: 13px; color: var(--ink-55); }
+
+.quick { display: flex; gap: 12px; padding: 24px 20px 28px; }
+.quick-btn {
+  flex: 1 0 0;
+  min-width: 0;
+  border-radius: 12px;
+  padding: 14px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}

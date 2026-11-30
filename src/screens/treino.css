@@ -1,0 +1,46 @@
+.treino-hero { gap: 12px; }
+.meta { display: flex; gap: 16px; font-size: 13px; font-weight: 500; color: rgba(255, 255, 255, 0.85); white-space: nowrap; }
+
+.exercises { display: flex; flex-direction: column; gap: 10px; padding: 24px 20px 4px; }
+.exercise { padding: 14px; overflow: hidden; }
+.exercise .top-row { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.exercise .texts { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; white-space: nowrap; }
+.exercise .texts p { overflow: hidden; text-overflow: ellipsis; }
+.log-btn { border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 600; white-space: nowrap; flex-shrink: 0; }
+.chev { position: relative; width: 16px; height: 16px; flex-shrink: 0; }
+.chev img { position: absolute; inset: 0; transition: opacity 0.2s; }
+
+.expanded { display: flex; flex-direction: column; gap: 14px; padding-top: 14px; }
+.divider { height: 1px; background: var(--ink-08); }
+.series-list { display: flex; flex-direction: column; gap: 10px; }
+.series-row { display: flex; align-items: center; gap: 8px; }
+.series-row .label { width: 58px; font-size: 13px; font-weight: 600; color: var(--ink-65); flex-shrink: 0; }
+.numbox {
+  background: #fff;
+  border: 1px solid var(--ink-15);
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  transition: border-color 0.2s;
+}
+.numbox:focus-within { border-color: var(--orange); }
+.numbox input { border: 0; background: transparent; font-size: 13px; font-weight: 600; padding: 0; height: 16px; line-height: 16px; }
+.numbox span { font-size: 11px; color: var(--ink-45); }
+.add-series {
+  width: 100%;
+  background: rgba(227, 66, 0, 0.08);
+  border: 1px dashed rgba(227, 66, 0, 0.35);
+  border-radius: 8px;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.actions { display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 28px; }

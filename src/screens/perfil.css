@@ -1,0 +1,30 @@
+.perfil-hero { align-items: center; gap: 16px; padding-bottom: 28px; }
+.edit-row { width: 100%; display: flex; align-items: center; justify-content: space-between; }
+.avatar { width: 120px; height: 120px; display: block; }
+
+.stats { display: flex; gap: 10px; padding: 20px 20px 4px; }
+.stat-card {
+  flex: 1 0 0;
+  min-width: 0;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: var(--soft-shadow);
+  padding: 16px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  white-space: nowrap;
+}
+.stat-ico { width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+
+.menu-wrap { display: flex; flex-direction: column; gap: 20px; padding: 20px 20px 28px; }
+.menu-col { display: flex; flex-direction: column; gap: 8px; }
+.menu-title { font-size: 12px; font-weight: 600; color: var(--ink-45); letter-spacing: 0.6px; }
+.menu-group { background: #fff; border-radius: 16px; box-shadow: var(--soft-shadow); overflow: hidden; display: flex; flex-direction: column; }
+.menu-divider { height: 1px; background: var(--ink-06); margin: 2px 0; }
+.menu-item { display: flex; align-items: center; gap: 12px; padding: 14px 16px; cursor: pointer; }
+.menu-item p { flex: 1; font-size: 14px; }
+.menu-ico { width: 30px; height: 30px; border-radius: 9px; background: rgba(227, 66, 0, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.menu-badge { background: var(--orange); color: #fff; font-size: 11px; font-weight: 700; min-width: 20px; height: 20px; border-radius: 10px; padding: 0 6px; display: flex; align-items: center; justify-content: center; }

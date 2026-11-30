@@ -1,0 +1,35 @@
+.form { display: flex; flex-direction: column; gap: 20px; padding: 24px 20px 8px; }
+.field { display: flex; flex-direction: column; gap: 8px; }
+
+.list-wrap { display: flex; flex-direction: column; gap: 10px; padding: 4px 20px; }
+.reorder { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.form-row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: #fff; position: relative; }
+.form-row .texts { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; white-space: nowrap; }
+.form-row .texts p { overflow: hidden; text-overflow: ellipsis; }
+.handle { font-size: 14px; font-weight: 700; color: var(--ink-25); touch-action: none; cursor: grab; padding: 8px 4px; margin: -8px -4px; }
+.remove { border-radius: 50%; background: var(--ink-06); display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 28px; height: 28px; }
+
+/* Refeição */
+.food-row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; }
+.food-row .texts { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; white-space: nowrap; }
+.food-ico { width: 40px; height: 40px; border-radius: 10px; background: rgba(158, 235, 170, 0.5); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.summary-card {
+  background: rgba(48, 140, 77, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+}
+.summary-card .macros-right { display: flex; gap: 12px; }
+.summary-card .macro { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+
+.suggestions {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+.suggestion { display: flex; justify-content: space-between; padding: 12px 14px; font-size: 14px; border-top: 1px solid var(--ink-06); }
+.suggestion:first-child { border-top: 0; }
