@@ -11,9 +11,9 @@ const TYPES = ['Musculação', 'Corrida', 'Funcional', 'Outro']
 
 /** Log a workout that was done: name, duration and the exercises with series × reps × kg. */
 export default function RegistrarTreino() {
-  const { back, showToast, ask, setTab } = useNav()
+  const { showToast, setTab } = useNav()
   const {
-    exercises, workoutName, trainedToday, setTrainedToday, setStreak, setWorkouts, setChallenges, streak, learned, learn,
+    trainedToday, setTrainedToday, setStreak, setWorkouts, setChallenges, streak, learned, learn,
   } = useData()
   const [name, setName] = useState('')
   const [type, setType] = useState('Musculação')
@@ -23,7 +23,6 @@ export default function RegistrarTreino() {
   const [tried, setTried] = useState(false)
 
   const nameError = tried && !name.trim() ? 'Dê um nome para o treino' : null
-  const dirty = name.trim() !== '' || items.length > 0
 
   const term = q.trim().toLowerCase()
   const matches = term
@@ -38,16 +37,7 @@ export default function RegistrarTreino() {
   }
   const addCustom = () => add({ name: q.trim(), sets: 3, reps: 10, kg: 0 })
   const change = (id, patch) => setItems((s) => s.map((x) => (x.id === id ? { ...x, ...patch } : x)))
-  const remove = (it) => {
-    const snapshot = items
-    setItems((s) => s.filter((x) => x.id !== it.id))
-    showToast(`${it.name} removido`, { label: 'Desfazer', onClick: () => setItems(snapshot) })
-  }
-  const useToday = () => {
-    setName(workoutName)
-    setType('Musculação')
-    setItems(exercises.map((e, i) => ({ id: Date.now() + i, name: e.name, sets: e.series.length, reps: e.reps, kg: e.kg })))
-  }
+  const remove = (it) => setItems((s) => s.filter((x) => x.id !== it.id))
 
   const save = () => {
     setTried(true)
@@ -65,21 +55,12 @@ export default function RegistrarTreino() {
       ? `Treino "${name.trim()}" registrado 💪`
       : `Treino registrado! 🔥 ${streak + 1} dias seguidos`)
   }
-  const leave = () => {
-    if (!dirty) return back()
-    ask({ title: 'Sair sem salvar?', body: 'O treino que você está registrando será perdido.', confirm: 'Sair sem salvar', cancel: 'Continuar', danger: true, onConfirm: back })
-  }
 
   return (
     <>
-      <TopBar title="Registrar treino" onBack={leave} />
+      <TopBar title="Registrar treino" />
       <div className="scroll">
         <div className="form" style={{ paddingBottom: 4 }}>
-          {exercises.length > 0 && !items.length && (
-            <Press className="btn-dashed" onClick={useToday}>
-              Usar treino de hoje · {workoutName}
-            </Press>
-          )}
           <div className="field">
             <label className="field-label" htmlFor="reg-treino-nome">Nome do treino</label>
             <label className={`input-box${nameError ? ' invalid' : ''}`} style={{ padding: '14px 16px' }}>
