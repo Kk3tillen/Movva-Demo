@@ -112,7 +112,7 @@ export default function Home() {
       </Stagger>
 
       <div className="quick">
-        <Press className="quick-btn" style={{ background: 'var(--orange)', color: 'var(--white)' }} onClick={() => setTab('treino')}>
+        <Press className="quick-btn" style={{ background: 'var(--orange)', color: 'var(--white)' }} onClick={() => push('registrarTreino')}>
           + Registrar treino
         </Press>
         <Press className="quick-btn" style={{ background: 'var(--mint)', color: 'var(--green)' }} onClick={() => push('refeicao')}>

@@ -10,6 +10,7 @@ import Dieta from './screens/Dieta.jsx'
 import Desafios from './screens/Desafios.jsx'
 import Perfil from './screens/Perfil.jsx'
 import CadastroTreino from './screens/CadastroTreino.jsx'
+import RegistrarTreino from './screens/RegistrarTreino.jsx'
 import Refeicao from './screens/Refeicao.jsx'
 import Notificacoes from './screens/Notificacoes.jsx'
 import Amigos from './screens/Amigos.jsx'
@@ -19,6 +20,7 @@ const STACK_SCREENS = {
   login: Login,
   cadastro: Cadastro,
   cadastroTreino: CadastroTreino,
+  registrarTreino: RegistrarTreino,
   refeicao: Refeicao,
   notificacoes: Notificacoes,
   amigos: Amigos,

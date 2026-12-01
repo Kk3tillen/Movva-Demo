@@ -19,6 +19,27 @@ const initialExercises = [
   { id: 5, name: 'Elevação pélvica', sets: 3, reps: 15, kg: 30, series: series(3, 15, 30) },
 ]
 
+export const EXERCISE_DB = [
+  { name: 'Agachamento livre', sets: 4, reps: 10, kg: 40 },
+  { name: 'Cadeira extensora', sets: 3, reps: 12, kg: 28 },
+  { name: 'Leg press 45°', sets: 4, reps: 10, kg: 90 },
+  { name: 'Cadeira flexora', sets: 3, reps: 12, kg: 24 },
+  { name: 'Elevação pélvica', sets: 3, reps: 15, kg: 30 },
+  { name: 'Stiff com halteres', sets: 3, reps: 12, kg: 16 },
+  { name: 'Afundo', sets: 3, reps: 10, kg: 12 },
+  { name: 'Panturrilha em pé', sets: 4, reps: 15, kg: 30 },
+  { name: 'Supino reto', sets: 4, reps: 10, kg: 30 },
+  { name: 'Supino inclinado', sets: 3, reps: 10, kg: 24 },
+  { name: 'Crucifixo', sets: 3, reps: 12, kg: 10 },
+  { name: 'Puxada frontal', sets: 4, reps: 10, kg: 35 },
+  { name: 'Remada baixa', sets: 3, reps: 12, kg: 30 },
+  { name: 'Desenvolvimento', sets: 3, reps: 10, kg: 14 },
+  { name: 'Elevação lateral', sets: 3, reps: 12, kg: 6 },
+  { name: 'Rosca direta', sets: 3, reps: 12, kg: 10 },
+  { name: 'Tríceps corda', sets: 3, reps: 12, kg: 15 },
+  { name: 'Abdominal', sets: 3, reps: 20, kg: 0 },
+]
+
 export const FOOD_DB = [
   { name: 'Arroz branco', portion: '150g · 1 xícara', kcal: 190, p: 4, c: 41, g: 0, icon: 'arroz' },
   { name: 'Frango grelhado', portion: '120g · 1 filé', kcal: 210, p: 32, c: 0, g: 8, icon: 'frango' },
