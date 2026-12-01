@@ -7,7 +7,7 @@ import chevronUp from '../assets/chevron-up.svg'
 import plus14 from '../assets/plus-14.svg'
 import './treino.css'
 
-function NumBox({ value, unit, onChange }) {
+export function NumBox({ value, unit, onChange }) {
   return (
     <label className="numbox" onClick={(e) => e.stopPropagation()}>
       <input

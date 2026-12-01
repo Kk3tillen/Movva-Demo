@@ -1,21 +1,12 @@
 import { useState } from 'react'
 import { AnimatePresence, Reorder, useDragControls, motion } from 'framer-motion'
-import { useNav, useData } from '../store.jsx'
+import { useNav, useData, EXERCISE_DB } from '../store.jsx'
 import { Press, TopBar, Chips, Empty, FieldError } from '../components/ui.jsx'
 import close14 from '../assets/close-14.svg'
 import plus16 from '../assets/plus-16.svg'
 import './forms.css'
 
-const POOL = [
-  { name: 'Agachamento livre', sets: 4, reps: 10, kg: 40 },
-  { name: 'Cadeira extensora', sets: 3, reps: 12, kg: 28 },
-  { name: 'Leg press 45°', sets: 4, reps: 10, kg: 90 },
-  { name: 'Cadeira flexora', sets: 3, reps: 12, kg: 24 },
-  { name: 'Elevação pélvica', sets: 3, reps: 15, kg: 30 },
-  { name: 'Stiff com halteres', sets: 3, reps: 12, kg: 16 },
-  { name: 'Afundo', sets: 3, reps: 10, kg: 12 },
-  { name: 'Panturrilha em pé', sets: 4, reps: 15, kg: 30 },
-]
+const POOL = EXERCISE_DB
 const desc = (it) => `${it.sets} séries × ${it.reps} reps · ${it.kg}kg`
 
 function Row({ item, onRemove }) {
